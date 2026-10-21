@@ -1,0 +1,15 @@
+{
+  "test_accuracy": 0.9823,
+  "precision_macro": 0.9823496842035626,
+  "recall_macro": 0.9822084821211792,
+  "f1_macro": 0.9822338281527452,
+  "test_loss": 0.05040035392530263,
+  "test_errors": 177,
+  "test_images": 10000,
+  "train_images": 50000,
+  "validation_images": 10000,
+  "selected_epoch": 5,
+  "selection": "minimum validation loss; official test used only after epoch selection",
+  "seed": 42,
+  "torch_version": "2.14.1+cpu"
+}
