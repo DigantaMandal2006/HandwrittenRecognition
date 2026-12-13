@@ -69,8 +69,5 @@ Training takes several minutes on CPU. The notebook reviews saved outputs; it do
 - `sample_digit.png`: an official test image for the prediction command.
 - `RESULTS.md`: measured results and limitations.
 
-## Limitations
-
-MNIST contains isolated digits; this model does not recognize letters, full words or sentences. Word/sentence recognition with CRNN is an optional extension in the task brief and is not implemented. Photos, unusual handwriting and multiple digits may perform worse. Softmax probabilities are not calibrated confidence estimates. Custom image preprocessing differs from the fixed MNIST test preprocessing, so benchmark accuracy does not measure photo accuracy. The official split is used; no new writer-identity isolation claim is made.
 
 
