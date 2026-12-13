@@ -1,6 +1,6 @@
 # HandwrittenRecognition
 
-** Handwritten Character Recognition**  
+ Handwritten Character Recognition 
 **Author: Diganta Mandal**
 
 Recognize handwritten digits **0–9** using image preprocessing and a Convolutional Neural Network (CNN), implemented in PyTorch. Uses MNIST, one of the datasets listed in the task brief. No separate frontend or backend.
